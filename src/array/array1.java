@@ -8,7 +8,7 @@ public class array1 {
 		s.add("tharak");
 		s.add("gokul");
 		System.out.println("students"+s);
-		System.out.println(s.get(0));
+		System.out.println(s.get(0)); 
 		s.set(1,"kiran");
 		System.out.println("students"+s);
 		s.remove("manoj");
